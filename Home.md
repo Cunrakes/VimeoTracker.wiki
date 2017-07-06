@@ -84,3 +84,6 @@ _function(vimeoTracker_instance, received_data)_<br>
 ### update_error_callback 
 _function(vimeoTracker_instance, received_data)_<br>
 **Description:** Callback called when the update request fails. Only used if update_url is set.
+
+
+# To be completed.
